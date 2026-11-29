@@ -1,5 +1,7 @@
 # tg-bot-template
 
+[![CI](https://github.com/octrow/tg-bot-template/actions/workflows/ci.yml/badge.svg)](https://github.com/octrow/tg-bot-template/actions/workflows/ci.yml)
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero.svg">
