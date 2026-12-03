@@ -116,9 +116,9 @@ class FailingResponse:
 
 def openrouter_config(**over):
     """Дефолтная конфигурация бота: единственная настроенная ступень - OpenRouter."""
-    base = dict(
-        repo_path=None,
-        openrouter_api_key="sk-or", openrouter_models=("z-ai/glm-5.3-flash",),
-        llm_provider="openrouter", agent_cache_ttl_s=0,
-    )
+    base = {
+        "repo_path": None,
+        "openrouter_api_key": "sk-or", "openrouter_models": ("z-ai/glm-5.3-flash",),
+        "llm_provider": "openrouter", "agent_cache_ttl_s": 0,
+    }
     return SimpleNamespace(**{**base, **over})
