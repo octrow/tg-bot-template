@@ -52,11 +52,11 @@ def notify(kind: str, code: int, *, mode: str = "", model: str = "", question: s
         return
     skipped = last[1] if last is not None else 0
     _window[kind] = [now, 0]
-    fields = dict(
-        kind=kind, code=code, mode=mode or "-", model=model or "-",
-        time=datetime.now(UTC).strftime("%Y-%m-%d %H:%M UTC"),
-        question=(question or "-")[:QUESTION_CHARS],
-    )
+    fields = {
+        "kind": kind, "code": code, "mode": mode or "-", "model": model or "-",
+        "time": datetime.now(UTC).strftime("%Y-%m-%d %H:%M UTC"),
+        "question": (question or "-")[:QUESTION_CHARS],
+    }
     # Пустой контекст: шапка режима и язык пользователя (`modes`) - не для
     # пуша админу.
     task = asyncio.create_task(_send(fields, skipped), context=contextvars.Context())
