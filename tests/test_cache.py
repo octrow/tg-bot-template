@@ -11,13 +11,13 @@ from .conftest import log_rows
 
 
 def _config(ttl_s: float, **overrides) -> SimpleNamespace:
-    base = dict(
-        repo_path=None,
-        openrouter_api_key="sk-or-test",
-        openrouter_models=("z-ai/glm-5.3-flash",),
-        llm_provider="openrouter",
-        agent_cache_ttl_s=ttl_s,
-    )
+    base = {
+        "repo_path": None,
+        "openrouter_api_key": "sk-or-test",
+        "openrouter_models": ("z-ai/glm-5.3-flash",),
+        "llm_provider": "openrouter",
+        "agent_cache_ttl_s": ttl_s,
+    }
     base.update(overrides)
     return SimpleNamespace(**base)
 
