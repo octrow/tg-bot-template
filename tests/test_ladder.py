@@ -19,11 +19,11 @@ FAST = (0.05, 0.1, 0.4)
 
 def _config(models=(GLM, LUNA, DEEP), steps=FAST, **over):
     # Оставшийся ключ прямого OpenAI (ADR-0004) - лестница обязана его не видеть.
-    base = dict(
-        repo_path=None, openai_api_key="sk-openai",
-        openrouter_api_key="sk-or", openrouter_models=models, llm_provider="openrouter",
-        agent_cache_ttl_s=3600, llm_steps={cls: steps for cls in cfg.LLM_CALL_CLASSES},
-    )
+    base = {
+        "repo_path": None, "openai_api_key": "sk-openai",
+        "openrouter_api_key": "sk-or", "openrouter_models": models, "llm_provider": "openrouter",
+        "agent_cache_ttl_s": 3600, "llm_steps": {cls: steps for cls in cfg.LLM_CALL_CLASSES},
+    }
     return SimpleNamespace(**{**base, **over})
 
 
