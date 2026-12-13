@@ -11,12 +11,24 @@ from .. import db, i18n
 from . import openrouter
 from .cache import cache_hit, cache_key, cache_store
 from .failures import (
-    FAILURE_NO_KEY, FAILURE_REJECTED, FAILURE_TIMEOUT, FAILURE_UNKNOWN, LADDER_DEADLINE,
-    StageFailure, failure_of, notify_agent_down,
+    FAILURE_NO_KEY,
+    FAILURE_REJECTED,
+    FAILURE_TIMEOUT,
+    FAILURE_UNKNOWN,
+    LADDER_DEADLINE,
+    StageFailure,
+    failure_of,
+    notify_agent_down,
 )
 from .stages import (
-    FULL_MAX_TOKENS, LIGHT_MAX_TOKENS, PROVIDER_OPENROUTER, STAGES, effective_provider,
-    knowledge_roots, stage_models, stage_url,
+    FULL_MAX_TOKENS,
+    LIGHT_MAX_TOKENS,
+    PROVIDER_OPENROUTER,
+    STAGES,
+    effective_provider,
+    knowledge_roots,
+    stage_models,
+    stage_url,
 )
 
 log = logging.getLogger(__name__)
