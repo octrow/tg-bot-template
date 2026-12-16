@@ -17,10 +17,15 @@ from telegram.constants import MessageLimit
 
 from .. import db, degeneration, i18n
 from ..reference_mode import CHAT_CONTEXT, REFERENCE_CONTEXT
-from .failures import DEFECT_DEGENERATE, DEFECT_TOO_LONG, DEFECT_TRUNCATED, AnswerRejected
+from . import tools
+from .failures import (
+    DEFECT_DEGENERATE,
+    DEFECT_TOO_LONG,
+    DEFECT_TRUNCATED,
+    AnswerRejected,
+)
 from .result import AgentResult
 from .stages import CHAT_URL, LIGHT_REASONING, PROVIDER_OPENROUTER, RESPONSES_URL
-from . import tools
 
 log = logging.getLogger(__name__)
 
