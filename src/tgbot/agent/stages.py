@@ -3,7 +3,11 @@
 
 from pathlib import Path
 
-from ..config import KNOWLEDGE_DIRS_DEFAULT, OPENROUTER_MODEL_DEFAULT, OPENROUTER_QUANTIZATIONS
+from ..config import (
+    KNOWLEDGE_DIRS_DEFAULT,
+    OPENROUTER_MODEL_DEFAULT,
+    OPENROUTER_QUANTIZATIONS,
+)
 
 # Ступень, исполнившая вызов (см. spec llm-stage-selection). Значение одно, но
 # поле остаётся в журнале и ключе кэша: старые записи с `openai` сопоставимы.
