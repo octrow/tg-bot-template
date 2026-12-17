@@ -10,7 +10,7 @@ import asyncio
 import contextvars
 import logging
 import time
-from datetime import datetime, UTC
+from datetime import UTC, datetime
 
 from . import i18n
 
