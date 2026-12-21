@@ -73,5 +73,5 @@ async def _send(fields: dict, skipped: int) -> None:
             text += i18n.t(lang, "FAILURE_PUSH_MORE", n=skipped)
         try:
             await bot.send_message(admin_id, text)
-        except Exception:  # noqa: BLE001 - один недоступный админ не мешает остальным
+        except Exception:  # один недоступный админ не мешает остальным
             log.warning("Пуш о сбое админу %s не ушёл", admin_id, exc_info=True)
