@@ -330,7 +330,7 @@ async def failure_callback(update, context):
     message = update.effective_message
     try:
         await _report_failure(deps.conn, message, lang, user_id, getattr(query, "data", "") or "")
-    except Exception:  # noqa: BLE001 - см. docstring
+    except Exception:  # см. docstring
         logger.warning("Отзыв о сбое не создан", exc_info=True)
         with contextlib.suppress(Exception):
             await message.reply_text(i18n.t(lang, "FAILURE_REPORT_FAILED"))
