@@ -2,7 +2,7 @@
 по языку сообщения."""
 
 import logging
-from datetime import datetime, timedelta, UTC
+from datetime import UTC, datetime, timedelta
 
 from .. import db, i18n, utils
 from ..access import is_private
