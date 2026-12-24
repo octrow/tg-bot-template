@@ -53,8 +53,10 @@ def _prefixes() -> tuple[str, ...]:
     """Начала шапок на всех языках: текст с ними шапку уже несёт (правка)."""
     out = []
     for lang in ("ru", "en"):
-        for name in i18n.texts(lang).MODE_HEADERS.values():
-            out.append(name.split("{")[0].strip())
+        out.extend(
+            name.split("{")[0].strip()
+            for name in i18n.texts(lang).MODE_HEADERS.values()
+        )
     return tuple(out)
 
 
