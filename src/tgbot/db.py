@@ -254,7 +254,7 @@ def open_mode_session(conn: sqlite3.Connection, user_id: int, mode: str) -> dict
 REFERENCE_STATUS = "reference"
 REFERENCE_DONE_STATUS = "reference_done"
 
-OPEN_STATUSES = ACTIVE_STATUSES + (REFERENCE_STATUS,)
+OPEN_STATUSES = (*ACTIVE_STATUSES, REFERENCE_STATUS)
 
 
 def _rotate_logs(conn: sqlite3.Connection) -> None:
