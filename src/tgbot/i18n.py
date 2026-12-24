@@ -30,7 +30,7 @@ class Texts:
     хуже - текст пропадёт из сообщения незаметно.
     """
 
-    __slots__ = ("lang", "_strings")
+    __slots__ = ("_strings", "lang")
 
     def __init__(self, lang: str, strings: dict):
         self.lang = lang
