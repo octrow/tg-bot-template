@@ -88,7 +88,7 @@ async def _classified(fast) -> str | None:
     обычный путь."""
     try:
         return await fast
-    except Exception:  # noqa: BLE001 - предложение лишь подсказка
+    except Exception:  # предложение лишь подсказка
         logger.warning("классификатор намерения упал", exc_info=True)
         return None
 
