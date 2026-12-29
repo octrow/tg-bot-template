@@ -199,6 +199,7 @@ def _run_git(plan: GitPlan) -> subprocess.CompletedProcess | Exception:
             text=True,
             timeout=plan.timeout,
             env=env,
+            check=False,
         )
     except (subprocess.SubprocessError, OSError) as exc:
         return exc
