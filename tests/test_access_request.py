@@ -4,12 +4,12 @@ from types import SimpleNamespace
 
 import pytest
 
+from tests.conftest import ADMIN_ID, buttons, log_rows, make_update, next_message_id
 from tgbot import db
 from tgbot.access import Access
 from tgbot.locales.ru import STRINGS as RU
 
-from .conftest import make_handlers, TEST_CONFIG
-from tests.conftest import ADMIN_ID, buttons, log_rows, make_update, next_message_id
+from .conftest import TEST_CONFIG, make_handlers
 
 REFUSAL = RU["REFUSAL"]
 ACCESS_ALREADY = RU["ACCESS_ALREADY"]
