@@ -163,7 +163,7 @@ class Dialogs:
         return list(dialog.pairs) if dialog is not None else []
 
     def remember(self, user_id: int, question: str, answer: str, token: str = "") -> None:
-        pairs = self.history(user_id) + [(question, answer)]
+        pairs = [*self.history(user_id), (question, answer)]
         self._by_user[user_id] = Dialog(
             pairs=pairs[-DIALOG_PAIRS:],
             at=self._clock(),
