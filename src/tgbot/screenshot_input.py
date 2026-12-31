@@ -11,7 +11,8 @@ import logging
 import time
 from collections.abc import Awaitable, Callable
 
-from . import db, i18n, packs as packs_mod, utils, vision
+from . import db, i18n, utils, vision
+from . import packs as packs_mod
 from .access import is_private
 from .agent.stages import STAGES, effective_provider, stage_url
 
