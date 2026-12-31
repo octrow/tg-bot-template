@@ -7,9 +7,8 @@ import contextlib
 import functools
 import html
 import json
-import re
-
 import logging
+import re
 
 import razdel
 import telegram.error
