@@ -221,6 +221,7 @@ def _read_revision(repo_path: str) -> str | None:
             text=True,
             timeout=REV_PARSE_TIMEOUT_S,
             env=env,
+            check=False,
         )
     except (subprocess.SubprocessError, OSError):
         return None
